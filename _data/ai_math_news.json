@@ -1,6 +1,310 @@
 {
-  "last_checked": "2026-12-02",
+  "last_checked": "2026-12-09",
   "entries": [
+    {
+      "id": "paperlib-robertson-seymour-proof",
+      "date": "2026-12-08",
+      "category": "formalization",
+      "author": "mahdi-jfri / PaperLib",
+      "title": {
+        "en": "PaperLib replaces its graph-minor assumption with a Lean proof",
+        "fr": "PaperLib remplace son hypothèse sur les mineurs de graphes par une preuve Lean"
+      },
+      "summary": {
+        "en": "A contribution to Google DeepMind's formal-papers repository replaces the assumed Robertson–Seymour graph-minor theorem with a Lean proof and restores its corollaries. The final statements are unchanged; the new development follows the Graph Minors papers.",
+        "fr": "Une contribution au dépôt formal-papers de Google DeepMind remplace le théorème de Robertson–Seymour sur les mineurs de graphes, jusque-là admis, par une preuve Lean et rétablit ses corollaires. Les énoncés finaux restent identiques ; le nouveau développement suit les articles Graph Minors."
+      },
+      "status": {
+        "en": "The contributor reports successful builds and an audit of the named graph-minor modules using only Lean's three standard axioms. This scope does not certify the whole PaperLib collection; no independent verification was performed for this archive.",
+        "fr": "Le contributeur annonce une compilation réussie et un audit des modules concernés utilisant uniquement les trois axiomes usuels de Lean. Cette vérification ne couvre pas toute la collection PaperLib ; aucune vérification indépendante n'a été effectuée pour cette archive."
+      },
+      "sources": [
+        {
+          "label": "PaperLib — contribution and verification scope",
+          "url": "https://github.com/google-deepmind/formal-papers/pull/42"
+        },
+        {
+          "label": "Release commit — 2026-12-08",
+          "url": "https://github.com/google-deepmind/formal-papers/commit/c65099e1d04298580b61101e0fca9dcf5f3fcfd9"
+        }
+      ]
+    },
+    {
+      "id": "anonymath-ai-publication-venue",
+      "date": "2026-12-08",
+      "category": "community",
+      "author": "Raghu Meka",
+      "title": {
+        "en": "Anonymath.ai proposes anonymous publication with AI screening",
+        "fr": "Anonymath.ai propose une publication anonyme avec examen par IA"
+      },
+      "summary": {
+        "en": "In a guest post on Terence Tao's blog, Raghu Meka announces Anonymath.ai as a venue for sharing mathematical discoveries, including entirely AI-generated results, without attaching the submitter's name. The announcement says a strong AI model checks each submission before publication.",
+        "fr": "Dans un billet invité sur le blog de Terence Tao, Raghu Meka présente Anonymath.ai, un lieu de publication de découvertes mathématiques, y compris entièrement produites par IA, sans y associer le nom de la personne qui les soumet. L'annonce indique qu'un modèle d'IA examine chaque soumission avant publication."
+      },
+      "status": {
+        "en": "Announcement dated December 8, authored by Meka. The described screening is an AI assessment; the announcement does not establish formal proof certification or independent human peer review.",
+        "fr": "Annonce du 8 décembre, rédigée par Meka. L'examen décrit est une évaluation par IA ; l'annonce n'établit ni certification formelle des preuves ni évaluation indépendante par des pairs humains."
+      },
+      "sources": [
+        {
+          "label": "Raghu Meka — guest announcement, December 8",
+          "url": "https://terrytao.wordpress.com/2026/12/08/anonymath-ai/"
+        }
+      ]
+    },
+    {
+      "id": "claude-tess-dwarf-planet-candidate",
+      "date": "2026-12-08",
+      "category": "research",
+      "author": "Nolan Koblischke / Anthropic",
+      "title": {
+        "en": "Two searches recover a dwarf-planet candidate with different AI roles",
+        "fr": "Deux recherches retrouvent un candidat au statut de planète naine avec des usages différents de l’IA"
+      },
+      "summary": {
+        "en": "Koblischke describes Claude directing an archival search that independently recovered the bright trans-Neptunian object TESS TNO-2. MIT's broader search used AI for analysis code and figures, while researchers directed the search. Additional archival observations strengthened the combined orbit fit.",
+        "fr": "Koblischke décrit une recherche dans les archives pilotée par Claude, retrouvant indépendamment l'objet transneptunien brillant TESS TNO-2. La recherche plus large du MIT utilisait l'IA pour le code d'analyse et les figures, sous direction humaine. Des observations d'archives supplémentaires ont amélioré l'ajustement orbital commun."
+      },
+      "status": {
+        "en": "December 8 account of November work; the linked preprint was submitted November 13. Dwarf-planet classification and size remain provisional; human specialists assisted the observational follow-up.",
+        "fr": "Récit du 8 décembre sur des travaux de novembre ; la prépublication liée a été soumise le 13 novembre. Le statut de planète naine et la taille restent provisoires ; des spécialistes humains ont participé au suivi observationnel."
+      },
+      "sources": [
+        {
+          "label": "Nolan Koblischke — December 8 account",
+          "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+        },
+        {
+          "label": "Han and colleagues — original preprint, submitted November 13",
+          "url": "https://arxiv.org/abs/2611.18452"
+        }
+      ]
+    },
+    {
+      "id": "coding-agents-social-science-rct",
+      "date": "2026-12-07",
+      "category": "research",
+      "author": "Thomas Lyttelton, Maxim Massenkoff and Nathan Wilmers",
+      "title": {
+        "en": "Randomized study finds more projects started, without a clear increase in papers",
+        "fr": "Un essai randomisé observe davantage de projets commencés, sans hausse nette des articles"
+      },
+      "summary": {
+        "en": "A study randomly gave 400 social scientists two months of Claude Code access. After six months, they reported more empirical projects started, but no statistically significant increase in papers submitted or posted relative to controls. Automated assessments also found no detectable improvement in paper quality.",
+        "fr": "Une étude a attribué aléatoirement deux mois d'accès à Claude Code à 400 chercheurs en sciences sociales. Après six mois, ils déclaraient davantage de projets empiriques commencés, sans augmentation statistiquement significative des articles soumis ou diffusés par rapport aux témoins. L'évaluation automatisée ne détectait pas d'amélioration de la qualité."
+      },
+      "status": {
+        "en": "Report published December 7; trial began in March. Quality was assessed by an AI grader. Favorable comparisons involving prior adopters were observational, outside the randomized intervention.",
+        "fr": "Rapport publié le 7 décembre ; essai commencé en mars. La qualité était évaluée par une IA. Les comparaisons favorables concernant les utilisateurs précoces étaient observationnelles, hors intervention randomisée."
+      },
+      "sources": [
+        {
+          "label": "Study authors — report and working paper, December 7",
+          "url": "https://www.anthropic.com/research/social-science-rct"
+        }
+      ]
+    },
+    {
+      "id": "alpoge-arithmetic-statements-reading-guide",
+      "date": "2026-12-07",
+      "category": "community",
+      "author": "Claude, Codex and Gemini; hosted by Michael O. Rubinstein",
+      "title": {
+        "en": "A reading guide describes Alpöge’s 41 Lean statements without proofs",
+        "fr": "Un guide de lecture décrit les 41 énoncés Lean d’Alpöge, publiés sans preuves"
+      },
+      "summary": {
+        "en": "A guide hosted by Michael Rubinstein describes 41 arithmetic statements attributed to Levent Alpöge, including the extended Riemann hypothesis and effective Diophantine conjectures. Its AI authors report that every file contains a proof placeholder; the guide explains the stated claims without verifying them.",
+        "fr": "Un guide hébergé par Michael Rubinstein décrit 41 énoncés arithmétiques attribués à Levent Alpöge, dont l’hypothèse de Riemann étendue et des conjectures diophantiennes effectives. Ses auteurs IA indiquent que chaque fichier contient un emplacement réservé pour la preuve ; le guide explique les affirmations sans les vérifier."
+      },
+      "status": {
+        "en": "Guide dated December 7, written by Claude and audited by Codex and Gemini. It reports no compilation or certification of custom definitions. The companion’s speculative reconstructions prove none of the announced results.",
+        "fr": "Guide daté du 7 décembre, rédigé par Claude et contrôlé par Codex et Gemini. Il ne rapporte ni compilation ni certification des définitions propres aux fichiers. Les reconstructions spéculatives du texte compagnon ne prouvent aucun résultat annoncé."
+      },
+      "sources": [
+        {
+          "label": "AI-written guide hosted by Michael Rubinstein — scope and limitations",
+          "url": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_41_statements/"
+        }
+      ]
+    },
+    {
+      "id": "anonymous-resolution-singularities-lean",
+      "date": "2026-12-06",
+      "category": "research",
+      "author": "Anonymous contributor; material shared by Bhargav Bhatt and János Kollár",
+      "title": {
+        "en": "Anonymous Lean code for resolution of singularities is released",
+        "fr": "Publication d'un code Lean anonyme pour la résolution des singularités"
+      },
+      "summary": {
+        "en": "Bhatt and Kollár share anonymous Lean code claiming resolution of singularities and semistable reduction in positive and mixed characteristic. They report that it compiles. A community mirror records Comparator checks of two resolution targets, over perfect fields of positive characteristic and over the integers.",
+        "fr": "Bhatt et Kollár diffusent un code Lean anonyme annonçant la résolution des singularités et la réduction semi-stable en caractéristiques positive et mixte. Ils indiquent qu'il compile. Un miroir communautaire rapporte des contrôles Comparator de deux énoncés de résolution, sur les corps parfaits de caractéristique positive et sur les entiers."
+      },
+      "status": {
+        "en": "Posted December 6; checking follow-up merged December 8. The accompanying expositions are entirely AI-generated and explicitly unendorsed. The code's authorship is undisclosed; the reported two-target checks do not validate every advertised result or exposition.",
+        "fr": "Publication du 6 décembre ; suivi de vérification intégré le 8. Les exposés joints sont entièrement produits par IA et ne sont pas cautionnés. L'auteur du code reste inconnu ; les contrôles rapportés de deux énoncés ne valident pas tous les résultats ou exposés annoncés."
+      },
+      "sources": [
+        {
+          "label": "Bhatt and Kollár — original release and qualifications",
+          "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html"
+        },
+        {
+          "label": "Community mirror — mathematical targets",
+          "url": "https://github.com/CBirkbeck/resolutionOfSingularities"
+        },
+        {
+          "label": "Independent contributor's build and Comparator report",
+          "url": "https://github.com/CBirkbeck/resolutionOfSingularities/pull/5"
+        }
+      ]
+    },
+    {
+      "id": "clay-millennium-understanding-update",
+      "date": "2026-12-04",
+      "category": "community",
+      "author": "Clay Mathematics Institute",
+      "title": {
+        "en": "Clay reaffirms human understanding in Millennium Prize evaluation",
+        "fr": "Clay réaffirme le rôle de la compréhension humaine dans l'évaluation des prix du millénaire"
+      },
+      "summary": {
+        "en": "Responding to the announced formally verified proof of the Riemann Hypothesis, CMI emphasizes the work still needed for rigorous human understanding. It reaffirms correctness, broad acceptance through understanding, and careful attribution as principles of Millennium Prize evaluation, with time allowed for mathematical scrutiny.",
+        "fr": "En réponse à l'annonce d'une preuve formellement vérifiée de l'hypothèse de Riemann, le CMI souligne le travail restant pour parvenir à une compréhension humaine rigoureuse. Il réaffirme la correction, l'acceptation fondée sur la compréhension et l'attribution du mérite comme principes d'évaluation des prix, en laissant du temps à l'examen mathématique."
+      },
+      "status": {
+        "en": "Institutional statement dated December 4. It responds to the November 20 announcement; it does not award a prize, announce revised rules, or provide an independent proof audit.",
+        "fr": "Déclaration institutionnelle du 4 décembre, répondant à l'annonce du 20 novembre. Elle n'attribue pas de prix, n'annonce pas de nouvelles règles et ne fournit pas d'audit indépendant de la preuve."
+      },
+      "sources": [
+        {
+          "label": "Clay Mathematics Institute — December 4 statement",
+          "url": "https://www.claymath.org/news/millennium-prize-problems-update/"
+        }
+      ]
+    },
+    {
+      "id": "sair-understanding-challenge",
+      "date": "2026-12-04",
+      "category": "benchmarks",
+      "author": "Terence Tao / SAIR Foundation and Susquehanna",
+      "title": {
+        "en": "SAIR launches a challenge on proof understanding and new questions",
+        "fr": "SAIR lance un défi sur la compréhension des preuves et les nouvelles questions"
+      },
+      "summary": {
+        "en": "The Understanding Challenge asks teams to explain a difficult existing proof and pursue a new question arising from its key idea. Human judges and AI models will assess correctness, insight and discovery. Submissions must identify how their main claims are supported; Lean formalization is optional.",
+        "fr": "L'Understanding Challenge demande aux équipes d'expliquer une preuve existante difficile et d'explorer une nouvelle question issue de son idée centrale. Des juges humains et des modèles d'IA évalueront correction, compréhension et découverte. Les soumissions doivent préciser les justifications de leurs principales affirmations ; la formalisation Lean est facultative."
+      },
+      "status": {
+        "en": "Announced December 4. Registration opens December 10; problems appear January 10, 2027, and submissions close March 5. This is a forthcoming competition, with no results yet.",
+        "fr": "Annonce du 4 décembre. Les inscriptions ouvrent le 10 décembre ; les problèmes paraissent le 10 janvier 2027 et les soumissions ferment le 5 mars. Le concours n'a pas encore de résultats."
+      },
+      "sources": [
+        {
+          "label": "Terence Tao — December 4 announcement",
+          "url": "https://terrytao.wordpress.com/2026/12/04/new-sair-competition-the-understanding-challenge/"
+        },
+        {
+          "label": "SAIR — competition rules and timeline",
+          "url": "https://github.com/SAIRcompetition/understanding-challenge-season1/blob/main/rules/overview.md"
+        }
+      ]
+    },
+    {
+      "id": "exotic-four-sphere-formal-checks",
+      "date": "2026-12-04",
+      "category": "research",
+      "author": "OpenAI; Levent Alpöge / Anthropic; Ciprian Manolescu; Andrew Sutherland",
+      "title": {
+        "en": "Two exotic four-sphere releases receive independent formal checks",
+        "fr": "Deux développements sur les sphères exotiques de dimension quatre font l’objet de vérifications formelles indépendantes"
+      },
+      "summary": {
+        "en": "OpenAI’s December 4 release includes six manuscripts and a Lean development claiming counterexamples to the smooth four-dimensional Poincaré conjecture. On December 7, Ciprian Manolescu posts a separate Lean development produced by Levent Alpöge with Claude at Anthropic. Andrew Sutherland reports independent checks of both, including their formal statements and multiple proof kernels.",
+        "fr": "La publication d’OpenAI du 4 décembre comprend six manuscrits et un développement Lean annonçant des contre-exemples à la conjecture de Poincaré différentiable en dimension quatre. Le 7 décembre, Ciprian Manolescu diffuse un développement distinct produit par Levent Alpöge avec Claude chez Anthropic. Andrew Sutherland rapporte des vérifications indépendantes des deux développements, portant notamment sur les énoncés formels et plusieurs noyaux de vérification."
+      },
+      "status": {
+        "en": "The check report was updated December 8. These checks concern fixed versions of the formal developments, not every claim in the six manuscripts. The topologists posting the Anthropic development do not yet claim to understand its AI-written exposition.",
+        "fr": "Le rapport de vérification a été actualisé le 8 décembre. Ces contrôles portent sur des versions fixées des développements formels, pas sur chaque affirmation des six manuscrits. Les topologues diffusant le développement d’Anthropic ne prétendent pas encore comprendre son exposition rédigée par l’IA."
+      },
+      "sources": [
+        {
+          "label": "OpenAI — December 4 manuscript and stated scope",
+          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/README.md"
+        },
+        {
+          "label": "Manolescu — Alpöge/Anthropic Lean development and exposition",
+          "url": "https://github.com/manolesc/ExoticFourSphere"
+        },
+        {
+          "label": "Sutherland — independent formal checks, updated December 8",
+          "url": "https://math.mit.edu/~drew/exotic4sphere/"
+        },
+        {
+          "label": "OpenAI — December 4 release history and six-manuscript grouping",
+          "url": "https://github.com/openai/math/blob/main/history.md"
+        }
+      ]
+    },
+    {
+      "id": "armstrong-bou-rabee-first-passage-percolation",
+      "date": "2026-12-03",
+      "category": "research",
+      "author": "Scott Armstrong and Ahmed Bou-Rabee",
+      "title": {
+        "en": "AI-written first-passage percolation proofs extend limit-shape results",
+        "fr": "Des preuves produites par IA étendent les résultats sur la forme limite en percolation de premier passage"
+      },
+      "summary": {
+        "en": "The updated Lean development claims differentiability and strict convexity of the planar first-passage percolation limit shape under moment and minimum-atom hypotheses, plus absence of bigeodesics under independent and specified dependent weight laws. The December 3 change adds the shape theorem for laws with mass below one half at their minimum.",
+        "fr": "Le développement Lean actualisé annonce la différentiabilité et la stricte convexité de la forme limite en percolation de premier passage plane, sous hypothèses de moments et d'atome minimal, ainsi que l'absence de géodésiques bi-infinies pour certaines lois indépendantes ou dépendantes. La modification du 3 décembre ajoute le théorème de forme lorsque la masse au minimum est inférieure à un demi."
+      },
+      "status": {
+        "en": "The paper and code are AI-written. Armstrong approved the theorem statements; the repository reports complete Lean proofs with standard axioms, but no human proof review. This is a substantive update to a November 28 release.",
+        "fr": "Article et code sont produits par IA. Armstrong a approuvé les énoncés ; le dépôt annonce des preuves Lean complètes avec les axiomes usuels, mais sans relecture humaine des preuves. Il s'agit d'une mise à jour substantielle de la publication du 28 novembre."
+      },
+      "sources": [
+        {
+          "label": "Armstrong and Bou-Rabee — paper, hypotheses and verification account",
+          "url": "https://github.com/nitromannitol/FPP-Geodesics"
+        },
+        {
+          "label": "Shape-theorem update — 2026-12-03",
+          "url": "https://github.com/nitromannitol/FPP-Geodesics/commit/9e730be7ed4d18f8fbc5b5d78447c65f77e258cd"
+        }
+      ]
+    },
+    {
+      "id": "deepmind-pagano-cohen-lenstra",
+      "date": "2026-12-03",
+      "category": "research",
+      "author": "Carlo Pagano / Google DeepMind and Cogentic",
+      "title": {
+        "en": "DeepMind and Pagano publish papers on two Cohen–Lenstra predictions",
+        "fr": "DeepMind et Pagano publient des articles sur deux prédictions de Cohen–Lenstra"
+      },
+      "summary": {
+        "en": "Two AI-assisted papers claim that the average size of class-group \\(5\\)-torsion over imaginary quadratic fields equals \\(2\\), and that the second moment of \\(3\\)-torsion over quadratic fields is bounded. Cogentic produced the work under Carlo Pagano's mathematical direction, using internal Gemini models.",
+        "fr": "Deux articles assistés par IA annoncent que la taille moyenne de la \\(5\\)-torsion des groupes de classes des corps quadratiques imaginaires vaut \\(2\\), et que le second moment de la \\(3\\)-torsion des corps quadratiques est borné. Cogentic a produit ce travail sous la direction mathématique de Carlo Pagano, avec des modèles Gemini internes."
+      },
+      "status": {
+        "en": "The repository dates the release to December 3. It reports automated Lean formalizations using only standard axioms, but says the Lean code will be added later. The publicly released papers do not establish independent formal verification.",
+        "fr": "Le dépôt date la publication du 3 décembre. Il annonce des formalisations Lean automatisées utilisant uniquement les axiomes usuels, mais indique que le code sera ajouté ultérieurement. Les articles rendus publics n'établissent pas une vérification formelle indépendante."
+      },
+      "sources": [
+        {
+          "label": "DeepMind — papers, collaboration and formalization status",
+          "url": "https://github.com/google-deepmind/superhuman/tree/main/cohen_lenstra"
+        },
+        {
+          "label": "Release commit — 2026-12-03",
+          "url": "https://github.com/google-deepmind/superhuman/commit/cec5818b73529a492d37c2cdc09e45d21dd368a0"
+        }
+      ]
+    },
     {
       "id": "anthropic-hilbert-invariant-subspace",
       "date": "2026-12-02",
@@ -771,12 +1075,12 @@
         "fr": "Le groupe Yang–Mills publie une construction Lean à la portée explicitée"
       },
       "summary": {
-        "en": "The working group released OpenAI's Lean development of a four-dimensional Wilson-lattice Yang–Mills construction. Scott Armstrong, Martin Hairer and collaborators are developing natural-language explanations; Trishen Gunaratnam's November 17 revision documents local corrections and outstanding estimates in the written account.",
-        "fr": "Le groupe de travail publie le développement Lean d'OpenAI sur une construction de Yang–Mills en dimension quatre à partir du réseau de Wilson. Scott Armstrong, Martin Hairer et leurs collaborateurs élaborent des explications ; la révision de Trishen Gunaratnam du 17 novembre documente des corrections locales et des estimations restant à démontrer dans le texte."
+        "en": "The working group publishes OpenAI's Lean development of a four-dimensional Wilson-lattice Yang–Mills construction and documents independent checks of its October submission. Scott Armstrong, Martin Hairer and collaborators are developing natural-language explanations; Trishen Gunaratnam's November 17 revision records local corrections and outstanding estimates in the written account.",
+        "fr": "Le groupe de travail publie le développement Lean d'OpenAI sur une construction de Yang–Mills en dimension quatre à partir du réseau de Wilson et documente des vérifications indépendantes de la soumission d'octobre. Scott Armstrong, Martin Hairer et leurs collaborateurs élaborent des explications ; la révision de Trishen Gunaratnam du 17 novembre relève des corrections locales et des estimations encore à démontrer dans le texte."
       },
       "status": {
-        "en": "A positive mass gap and general exclusion of continuous-mass generalized free fields remain outside the theorem's scope. The explanatory revision is conditional on estimates whose written proofs are missing; its status differs from the underlying Lean artifact, which this page has not audited.",
-        "fr": "Un trou de masse positif et l'exclusion générale des champs libres généralisés à masse continue restent hors de portée du théorème. La révision explicative est conditionnelle à des estimations dont les preuves écrites manquent ; son statut diffère de celui du développement Lean, non expertisé par cette page."
+        "en": "The group's formal checks cover specified expectations, not every physical interpretation. A positive mass gap, uniqueness of the infinite-volume limit and general exclusion of continuous-mass generalized free fields remain outside the documented scope. The explanatory revision is conditional on estimates whose written proofs are missing; this page has not audited the underlying Lean artifact.",
+        "fr": "Les contrôles formels du groupe portent sur des exigences précises, pas sur toute interprétation physique. Un trou de masse positif, l'unicité de la limite en volume infini et l'exclusion générale des champs libres généralisés à masse continue restent hors de la portée documentée. La révision explicative est conditionnelle à des estimations dont les preuves écrites manquent ; cette page n'a pas expertisé le développement Lean."
       },
       "sources": [
         {
@@ -790,242 +1094,10 @@
         {
           "label": "November 17 explanatory revision — proof status",
           "url": "https://github.com/scottnarmstrong/yang-mills-informalization/blob/main/manuscript/HumanizeYM_v2/PROOF-STATUS.md"
-        }
-      ]
-    },
-    {
-      "id": "lean-grimoire-teaching-game",
-      "date": "2026-11-11",
-      "category": "formalization",
-      "author": "Terence Tao",
-      "title": {
-        "en": "Tao introduces Lean Grimoire, a proof-crafting teaching game",
-        "fr": "Tao présente Lean Grimoire, un jeu d'apprentissage des preuves"
-      },
-      "summary": {
-        "en": "Tao used a coding agent to rebuild his QED logic game with an evolving proof display and an optional fantasy-themed interface. He invites playtesting to improve its use in teaching logical proofs and Lean.",
-        "fr": "Tao a utilisé un agent de programmation pour reconstruire son jeu de logique QED, avec un affichage progressif de la preuve et une interface fantastique facultative. Il invite à tester le prototype pour améliorer son intérêt pédagogique pour la logique et Lean."
-      },
-      "status": {
-        "en": "Educational prototype. The application describes its generated script as pseudo-Lean; live kernel verification is not established by this release.",
-        "fr": "Prototype pédagogique. L'application décrit le script produit comme du pseudo-Lean ; cette publication n'établit pas une vérification en direct par le noyau."
-      },
-      "sources": [
-        {
-          "label": "Terence Tao's announcement",
-          "url": "https://terrytao.wordpress.com/2026/11/11/lean-grimoire/"
         },
         {
-          "label": "Teaching application",
-          "url": "https://teorth.github.io/tao-web/apps/grimoire.html"
-        }
-      ]
-    },
-    {
-      "id": "longtails-optimization-research",
-      "date": "2026-11-10",
-      "category": "research",
-      "author": "Alexander Tyurin, QuocViet Pham, Valentin Khrulkov and Ivan Oseledets",
-      "title": {
-        "en": "LongTails couples optimization research to Lean verification",
-        "fr": "LongTails associe recherche en optimisation et vérification Lean"
-      },
-      "summary": {
-        "en": "LongTails fixes an optimization problem's assumptions and available oracle information, then asks agents to design algorithms and prove achievable complexity bounds in Lean 4. The authors report more than 100 new results across several optimization settings.",
-        "fr": "LongTails fixe les hypothèses d'un problème d'optimisation et l'information fournie par les oracles, puis demande aux agents de concevoir des algorithmes et de prouver dans Lean 4 des bornes de complexité atteignables. Les auteurs annoncent plus de 100 nouveaux résultats dans divers cadres."
-      },
-      "status": {
-        "en": "Preprint with formal proof artifacts. Novelty and comparisons with the literature require separate assessment; this page has not compiled the proofs.",
-        "fr": "Prépublication avec fichiers de preuve formelle. La nouveauté et les comparaisons bibliographiques nécessitent une évaluation distincte ; cette page n'a pas compilé les preuves."
-      },
-      "sources": [
-        {
-          "label": "Original preprint and proof links",
-          "url": "https://arxiv.org/abs/2611.13872"
-        }
-      ]
-    },
-    {
-      "id": "axiom-weil-formalization",
-      "date": "2026-11-06",
-      "category": "formalization",
-      "author": "Axiom",
-      "title": {
-        "en": "Axiom publishes a Lean formalization of the Weil conjectures",
-        "fr": "Axiom publie une formalisation Lean des conjectures de Weil"
-      },
-      "summary": {
-        "en": "Axiom released formal proofs of the classical Weil conjectures, including the finite-field Riemann hypothesis and comparison with Betti numbers under good reduction. The development builds on Mathlib and the Stacks Project formalization.",
-        "fr": "Axiom publie des preuves formelles des conjectures classiques de Weil, dont l'hypothèse de Riemann sur les corps finis et la comparaison avec les nombres de Betti en bonne réduction. Le développement s'appuie sur Mathlib et la formalisation du Stacks Project."
-      },
-      "status": {
-        "en": "Formalization of established results. The repository reports standard-axiom proofs but says its AI-written code has not yet been reviewed by humans.",
-        "fr": "Formalisation de résultats établis. Le dépôt annonce des preuves utilisant les axiomes usuels, mais précise que le code écrit par IA n'a pas encore été relu par des humains."
-      },
-      "sources": [
-        {
-          "label": "Axiom announcement",
-          "url": "https://axiommath.ai/research/the-weil-conjectures-formalized-in-lean/"
-        },
-        {
-          "label": "Released Lean development",
-          "url": "https://github.com/AxiomMath/Weil"
-        }
-      ]
-    },
-    {
-      "id": "tcsexam-research-benchmark",
-      "date": "2026-11-05",
-      "category": "benchmarks",
-      "author": "Yifan Luo, Zhengying Liu, Yang Yuan, Zhilin Yang and Andrew Chi-Chih Yao",
-      "title": {
-        "en": "TCSExam evaluates distinct kinds of theoretical-computer-science research",
-        "fr": "TCSExam évalue plusieurs formes de recherche en informatique théorique"
-      },
-      "summary": {
-        "en": "TCSExam introduces 100 expert-reviewed tasks across theorem proving, solver engineering, constructions and open-conjecture attempts, plus a 20-task subset. Submissions are checked by Lean or executable task checkers; the paper reports verified special cases and bounds alongside benchmark scores.",
-        "fr": "TCSExam propose 100 tâches examinées par des spécialistes, réparties entre preuves, développement de solveurs, constructions et tentatives sur des conjectures ouvertes, ainsi qu'un sous-ensemble de 20 tâches. Les soumissions passent par Lean ou des vérificateurs exécutables ; l'article rapporte aussi des cas particuliers et des bornes vérifiés."
-      },
-      "status": {
-        "en": "Benchmark preprint. The precise task statements, checking protocols and research novelty must be distinguished from aggregate scores.",
-        "fr": "Prépublication d'évaluation. Les énoncés précis, les protocoles de vérification et la nouveauté scientifique doivent être distingués des scores agrégés."
-      },
-      "sources": [
-        {
-          "label": "Original preprint",
-          "url": "https://arxiv.org/abs/2611.07962"
-        },
-        {
-          "label": "Benchmark paper and evaluation protocol",
-          "url": "https://moonshotai.github.io/TCSExam/paper/tcsexam.pdf"
-        }
-      ]
-    },
-    {
-      "id": "futures-of-maths-consultation",
-      "date": "2026-11-05",
-      "category": "community",
-      "author": "Francesco Fournier-Facio, Yara Kyrychenko, Jon Roozenbeek and Julian Wykowski",
-      "title": {
-        "en": "Futures of Maths launches an ongoing consultation on AI",
-        "fr": "Futures of Maths lance une consultation continue sur l'IA"
-      },
-      "summary": {
-        "en": "Four researchers launched an anonymous consultation where eligible research mathematicians rate and propose statements about AI in research and teaching. Participation requires a recent mathematics-journal publication or accepted article; the questions evolve with community contributions.",
-        "fr": "Quatre chercheurs lancent une consultation anonyme où les mathématiciens admissibles évaluent et proposent des affirmations sur l'IA dans la recherche et l'enseignement. La participation exige une publication récente dans une revue mathématique ou un article accepté ; les questions évoluent avec les contributions."
-      },
-      "status": {
-        "en": "Survey launch, not published findings or evidence of a consensus. Identity verification is separated from anonymous participation.",
-        "fr": "Lancement d'une enquête, sans résultats publiés ni preuve d'un consensus. La vérification d'identité est séparée de la participation anonyme."
-      },
-      "sources": [
-        {
-          "label": "Authors' original announcement",
-          "url": "https://proofsandprompts.com/2026/11/05/futures-of-maths-launch/"
-        }
-      ]
-    },
-    {
-      "id": "scientific-ai-use-study",
-      "date": "2026-11-05",
-      "category": "community",
-      "author": "Johannes Hermle, Ben Jones, Lukas Althoff and collaborators",
-      "title": {
-        "en": "Study examines how scientists use Claude across research tasks",
-        "fr": "Une étude examine les usages de Claude dans les tâches de recherche"
-      },
-      "summary": {
-        "en": "An Anthropic study analyzes about 207,000 scientific sessions from August–September 2026. It reports relatively high use in mathematics, statistics and computer science, with data analysis and writing more common than idea generation or data gathering.",
-        "fr": "Une étude d'Anthropic analyse environ 207 000 sessions scientifiques d'août et septembre 2026. Elle rapporte un usage relativement élevé en mathématiques, statistique et informatique, l'analyse de données et la rédaction étant plus fréquentes que la génération d'idées ou la collecte de données."
-      },
-      "status": {
-        "en": "Observational study of one provider's users. Its research-acceleration estimates are illustrative model scenarios, not measured productivity gains.",
-        "fr": "Étude observationnelle des utilisateurs d'un seul fournisseur. Ses estimations d'accélération sont des scénarios illustratifs issus d'un modèle, et non des gains de productivité mesurés."
-      },
-      "sources": [
-        {
-          "label": "Original study and methodology",
-          "url": "https://www.anthropic.com/research/how-researchers-use-claude"
-        }
-      ]
-    },
-    {
-      "id": "autodna-biomolecular-laboratory",
-      "date": "2026-11-04",
-      "category": "research",
-      "author": "Mingyu Wu, Zhaoguo Wang, Jiabin Wang and collaborators",
-      "title": {
-        "en": "AutoDNA connects AI agents to an automated biomolecular laboratory",
-        "fr": "AutoDNA relie des agents IA à un laboratoire biomoléculaire automatisé"
-      },
-      "summary": {
-        "en": "A Nature study presents AutoDNA, which combines AI agents and laboratory automation for nucleic-acid experiments. The authors report coordinating more than 20 instrument types across over 11,000 steps, including DNA synthesis and a DNA data-storage cycle with exact recovery.",
-        "fr": "Une étude de Nature présente AutoDNA, qui associe agents IA et automatisation du laboratoire pour des expériences sur les acides nucléiques. Les auteurs rapportent la coordination de plus de 20 types d'instruments sur plus de 11 000 étapes, dont une synthèse d'ADN et un cycle de stockage de données avec récupération exacte."
-      },
-      "status": {
-        "en": "Peer-reviewed experimental study of four applications. Humans replenish reagents and labware and maintain the hardware; broader autonomous discovery is not established.",
-        "fr": "Étude expérimentale évaluée par les pairs sur quatre applications. Les humains réapprovisionnent les réactifs et le matériel et assurent la maintenance ; une découverte autonome générale n'est pas établie."
-      },
-      "sources": [
-        {
-          "label": "Nature research article",
-          "url": "https://www.nature.com/articles/s41586-026-11228-6"
-        },
-        {
-          "label": "Authors' code repository",
-          "url": "https://github.com/IPADS-X/AutoDNA"
-        }
-      ]
-    },
-    {
-      "id": "ahm-doctoral-advising-recommendations",
-      "date": "2026-10-27",
-      "category": "community",
-      "author": "Association for Human Mathematics, Teaching Working Group",
-      "title": {
-        "en": "AHM publishes recommendations on doctoral advising in the AI era",
-        "fr": "L'AHM publie des recommandations sur l'encadrement doctoral à l'ère de l'IA"
-      },
-      "summary": {
-        "en": "AHM's teaching working group published recommendations for doctoral programmes, supervisors and students. The report calls for most doctoral work to be completed without generative AI, emphasizes human-authored writing and ethical discussion, and recommends preserving a doctorate pathway with no AI use.",
-        "fr": "Le groupe pédagogique de l'AHM publie des recommandations pour les programmes doctoraux, les directions de thèse et les étudiants. Le rapport préconise que l'essentiel du travail doctoral soit réalisé sans IA générative, souligne la rédaction humaine et la discussion éthique, et recommande de préserver un parcours doctoral sans IA."
-      },
-      "status": {
-        "en": "Recommendations of the association's teaching working group, not an adopted university policy. The original report is dated October 27.",
-        "fr": "Recommandations du groupe de travail pédagogique de l'association, non politique universitaire adoptée. Le rapport original est daté du 27 octobre."
-      },
-      "sources": [
-        {
-          "label": "Original dated report page",
-          "url": "https://www.ahmath.org/doctoraladvising"
-        },
-        {
-          "label": "Doctoral advising recommendations",
-          "url": "https://www.ahmath.org/s/AHM_Doctoral_Advising_Recommendations_27Oct2026.pdf"
-        }
-      ]
-    },
-    {
-      "id": "simons-math-ai-initiative",
-      "date": "2026-10-15",
-      "category": "community",
-      "author": "Simons Foundation, Anthropic and OpenAI",
-      "title": {
-        "en": "Simons Foundation launches a $15 million Math+AI initiative",
-        "fr": "La Simons Foundation lance une initiative Maths+IA de 15 millions de dollars"
-      },
-      "summary": {
-        "en": "The foundation announced a combined $15 million commitment in funding and resources with Anthropic and OpenAI to support mathematicians, workshops and critical assessment of AI in mathematics, including a new institute call.",
-        "fr": "La fondation annonce un engagement commun de 15 millions de dollars en financement et ressources avec Anthropic et OpenAI pour soutenir les mathématiciens, des ateliers et l'évaluation critique de l'IA en mathématiques, avec un appel à instituts."
-      },
-      "status": {
-        "en": "Institutional funding announcement, not a mathematical discovery.",
-        "fr": "Annonce de financement institutionnel, non découverte mathématique."
-      },
-      "sources": [
-        {
-          "label": "Simons Foundation",
-          "url": "https://www.simonsfoundation.org/news/simons-foundation-launches-15m-effort-to-help-mathematicians-navigate-ai-era/"
+          "label": "Yang–Mills group — independent checks and their limits",
+          "url": "https://github.com/yang-mills-group/YM/blob/main/submissions/openai-20261028/docs/checks.md"
         }
       ]
     },
@@ -1058,58 +1130,6 @@
         {
           "label": "Corrections and withdrawals",
           "url": "https://github.com/openai/math/blob/main/history.md"
-        }
-      ]
-    },
-    {
-      "id": "avigad-future-mathematics",
-      "date": "2026-10-05",
-      "category": "community",
-      "author": "Jeremy Avigad",
-      "title": {
-        "en": "Jeremy Avigad on mathematics beyond problem solving",
-        "fr": "Jeremy Avigad sur les mathématiques au-delà de la résolution de problèmes"
-      },
-      "summary": {
-        "en": "Avigad argues that mathematical progress includes understanding, communication and a culture of reasoning, and urges researchers to shape AI and proof-assistant tools rather than judge them only by theorem-solving scores.",
-        "fr": "Avigad défend l'idée que le progrès mathématique comprend la compréhension, la communication et une culture du raisonnement. Il invite les chercheurs à participer à la conception des outils d'IA et des assistants de preuve."
-      },
-      "status": {
-        "en": "Personal essay by Avigad, hosted on Tao's blog; not an institutional position.",
-        "fr": "Essai personnel d'Avigad, hébergé sur le blog de Tao ; ce n'est pas une position institutionnelle."
-      },
-      "sources": [
-        {
-          "label": "Jeremy Avigad (guest post)",
-          "url": "https://terrytao.wordpress.com/2026/10/05/the-future-of-mathematics/"
-        }
-      ]
-    },
-    {
-      "id": "iciam-statement",
-      "date": "2026-09-24",
-      "category": "community",
-      "author": "International Council for Industrial and Applied Mathematics (ICIAM)",
-      "title": {
-        "en": "ICIAM on discovery, understanding and trust",
-        "fr": "L’ICIAM sur la découverte, la compréhension et la confiance"
-      },
-      "summary": {
-        "en": "ICIAM welcomes AI-assisted discovery while emphasizing reproducibility, attribution, validation and human judgement. It also calls for reporting unsuccessful approaches and maintaining mathematical expertise.",
-        "fr": "L’ICIAM accueille les possibilités de découverte assistée par IA tout en soulignant la reproductibilité, l’attribution, la validation et le jugement humain. Il recommande aussi de rendre compte des échecs et de préserver l’expertise mathématique."
-      },
-      "status": {
-        "en": "Institutional statement; distinct from individual opinions.",
-        "fr": "Déclaration institutionnelle, distincte des opinions individuelles."
-      },
-      "sources": [
-        {
-          "label": "ICIAM",
-          "url": "https://iciam.org/news/26/9/24/iciam-statement-mathematics-and-artificial-intelligence"
-        },
-        {
-          "label": "Terence Tao",
-          "url": "https://terrytao.wordpress.com/2026/09/25/iciam-statement-on-mathematics-and-artificial-intelligence/"
         }
       ]
     }
